@@ -57,3 +57,36 @@ Every listing should have an ongoing free plan or genuinely free access—not ju
 # Code Coverage
 
 [Codecov](https://about.codecov.io) - Automated code coverage reporting and analysis for GitHub, GitLab, and Bitbucket repositories. The free Developer plan supports open-source repositories and includes limited private-repository uploads for eligible single-user teams. [Pricing](https://about.codecov.io/pricing/).
+
+# Serverless & Edge Computing
+
+[Cloudflare Workers](https://workers.cloudflare.com) - Deploy serverless applications and APIs to Cloudflare's global network. The Free plan includes 100,000 requests per day across Workers, with CPU and storage limits. [Pricing and limits](https://developers.cloudflare.com/workers/platform/pricing/).
+
+# Backend-as-a-Service & Databases
+
+[Supabase](https://supabase.com) - Open-source Firebase alternative with managed Postgres, authentication, storage, realtime APIs, and edge functions. The Free plan includes 2 active projects, 500 MB database per project, 50,000 monthly active users, and 5 GB egress; free projects pause after one week of inactivity. [Pricing](https://supabase.com/pricing).
+
+[Turso](https://turso.tech) - Managed distributed SQLite database platform for applications and edge workloads. The Free plan includes up to 100 databases, 5 GB storage, 500 million rows read, and 10 million rows written per month. [Pricing](https://turso.tech/pricing).
+
+# Authentication & User Management
+
+[Clerk](https://clerk.com) - Authentication and user-management platform with prebuilt sign-in, sign-up, and profile components. The free Hobby plan includes unlimited applications and up to 50,000 monthly retained users per application, with feature and usage limits. [Pricing](https://clerk.com/pricing).
+
+# CI/CD & Build Automation
+
+[CircleCI](https://circleci.com) - Cloud CI/CD platform for automating builds, tests, and deployments. The Free plan includes up to 6,000 build minutes per month on the small Docker resource class and up to 5 active users; resource and concurrency limits apply. [Pricing](https://circleci.com/pricing/).
+
+# API Development & Testing
+
+[Postman](https://www.postman.com) - API platform for sending requests, managing collections and environments, creating API specifications, and testing endpoints. The Free plan includes the core API client, collection runner, mock servers, and limited AI credits. [Pricing](https://www.postman.com/pricing/).
+
+[Hoppscotch](https://hoppscotch.com) - Open-source API development and testing tool for REST, GraphQL, and realtime protocols. Its free cloud plan supports personal workspaces, collections, environments, scripts, tests, and collection runs. [Pricing](https://hoppscotch.com/pricing).
+
+# Email API & Transactional Email
+
+[Resend](https://resend.com) - Developer-focused email API with SDKs for popular programming languages and support for transactional email. The Free plan includes 3,000 emails per month, with a daily limit of 100 emails and up to 3 domains. [Pricing](https://resend.com/pricing).
+
+# Monitoring & Observability
+
+[Better Stack](https://betterstack.com) - Monitor website uptime, application errors, logs, traces, and status pages from one platform. Its free plan for personal projects includes 10 monitors and heartbeats, 1 status page, 100,000 exceptions per month, and limited telemetry retention. [Pricing](https://betterstack.com/pricing).
+

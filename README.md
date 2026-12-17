@@ -28,6 +28,8 @@ Every listing should have an ongoing free plan or genuinely free access—not ju
 
 [Vercel](https://vercel.com) - Deploy frontend projects and web applications with automatic Git integrations and a global CDN. The Hobby plan is free for personal, non-commercial use; commercial projects require an eligible paid plan. [Pricing](https://vercel.com/pricing).
 
+[Railway](https://railway.com) - Deploy applications, APIs, and databases with an integrated developer platform. The $0 Free plan includes $5 of resource usage each month with no credit card required; container services sleep after 5–10 minutes of outbound inactivity and stop when the monthly allowance is exhausted. Static websites have unmetered bandwidth. [Free plan details](https://docs.railway.com/pricing/free-plan).
+
 # Icon Fonts & Libraries
 
 [Bootstrap Icons](https://icons.getbootstrap.com) - Free, open-source icon library with SVGs, SVG sprites, and web-font formats.
@@ -74,9 +76,15 @@ Every listing should have an ongoing free plan or genuinely free access—not ju
 
 [Turso](https://turso.tech) - Managed distributed SQLite database platform for applications and edge workloads. The Free plan includes up to 100 databases, 5 GB storage, 500 million rows read, and 10 million rows written per month. [Pricing](https://turso.tech/pricing).
 
+[Appwrite](https://appwrite.io) - Open-source backend platform with authentication, databases, storage, functions, realtime, and hosting. The Free plan includes 2 projects, 75,000 monthly active users, 2 GB storage, 5 GB bandwidth, 750,000 function executions, and 500,000 database reads per month; projects pause after one week of inactivity. [Pricing and limits](https://appwrite.io/pricing).
+
+[Convex](https://convex.dev) - Backend platform with a reactive database, server functions, file storage, and realtime sync. The Free plan includes 1 million function calls, 0.5 GB database storage, 1 GB file storage, and 20 GB-hours of action compute per month; hard resource caps apply. [Pricing](https://www.convex.dev/pricing) · [Usage limits](https://docs.convex.dev/production/state/limits).
+
 # Authentication & User Management
 
 [Clerk](https://clerk.com) - Authentication and user-management platform with prebuilt sign-in, sign-up, and profile components. The free Hobby plan includes unlimited applications and up to 50,000 monthly retained users per application, with feature and usage limits. [Pricing](https://clerk.com/pricing).
+
+[Auth0](https://auth0.com) - Identity platform for adding authentication and authorization to web, mobile, and application projects. The Free plan includes up to 25,000 monthly active users, passwordless authentication, social connections, and up to 5 organizations; custom-domain verification requires a card. [Pricing](https://auth0.com/pricing).
 
 # CI/CD & Build Automation
 
@@ -92,9 +100,17 @@ Every listing should have an ongoing free plan or genuinely free access—not ju
 
 [Resend](https://resend.com) - Developer-focused email API with SDKs for popular programming languages and support for transactional email. The Free plan includes 3,000 emails per month, with a daily limit of 100 emails and up to 3 domains. [Pricing](https://resend.com/pricing).
 
+[Brevo](https://www.brevo.com) - Email delivery and marketing platform with transactional email capabilities. The Free plan includes 300 email sends per day and storage for up to 100,000 contacts; daily sending allowances reset and do not roll over. [Plan details](https://help.brevo.com/hc/en-us/articles/208589409-About-Brevo-s-pricing-plans).
+
+[MailerSend](https://www.mailersend.com) - Developer-focused transactional email service with an email API, SMTP relay, and drag-and-drop template builder. The Free plan includes 500 emails per month. [Pricing](https://www.mailersend.com/pricing).
+
 # Monitoring & Observability
 
 [Better Stack](https://betterstack.com) - Monitor website uptime, application errors, logs, traces, and status pages from one platform. Its free plan for personal projects includes 10 monitors and heartbeats, 1 status page, 100,000 exceptions per month, and limited telemetry retention. [Pricing](https://betterstack.com/pricing).
+
+[UptimeRobot](https://uptimerobot.com) - Website and service uptime monitoring with HTTP, keyword, ping, and port checks. The Free plan includes 50 monitors, 5-minute check intervals, and status pages; it can be used for personal and commercial projects without a credit card. [Free plan details](https://help.uptimerobot.com/en/articles/11604710-who-should-use-uptimerobot-s-free-plan).
+
+[Grafana Cloud](https://grafana.com/products/cloud/) - Hosted observability platform for metrics, logs, traces, dashboards, and alerting. Its always-free tier includes a limited allowance for telemetry and host monitoring, with no credit card required; check the current per-product quotas before onboarding. [Pricing and free allowances](https://grafana.com/pricing/).
 
 # Vector Databases & Embeddings
 
@@ -104,7 +120,20 @@ Every listing should have an ongoing free plan or genuinely free access—not ju
 
 [Upstash Redis](https://upstash.com) - Serverless Redis database with REST API access and pay-per-request pricing. The Free plan includes one database, 250 MB data, 500,000 commands per month, and 10 GB monthly bandwidth. [Pricing](https://upstash.com/pricing/redis).
 
+# Managed Databases & Streaming
+
+[Aiven](https://aiven.io) - Managed open-source data infrastructure with free services for PostgreSQL, Apache Kafka, OpenSearch, and Valkey. Free resources include 1 GB RAM and 1 GB storage for PostgreSQL, Kafka throughput up to 250 KiB/s, and 4 GB RAM with 20 GB storage for OpenSearch. No credit card or expiry; inactive services may be powered off. [Free tier](https://aiven.io/free-tier) · [Service limits](https://aiven.io/docs/platform/concepts/service-pricing).
+
 # Analytics & Data APIs
 
 [Tinybird](https://www.tinybird.co) - Serverless ClickHouse platform for ingesting event data, running real-time analytics, and publishing SQL queries as APIs. The no-time-limit Free plan includes 10 GB storage, 1,000 requests per day, and shared compute. [Free plan details](https://www.tinybird.co/docs/forward/pricing/free).
 
+# Background Jobs & Workflow Automation
+
+[Trigger.dev](https://trigger.dev) - Open-source background job and task platform for running reliable long-running tasks, scheduled jobs, and AI workflows. The Free plan includes $5 in monthly usage credits, 20 concurrent runs, unlimited tasks, 5 team members, and 10 schedules; runs stop when credits are exhausted. [Pricing](https://trigger.dev/pricing).
+
+[Inngest](https://inngest.com) - Durable execution and event-driven workflow platform for background jobs, queues, scheduled tasks, and serverless functions. The Free plan includes 50,000 executions per month, 5 seats, 5 concurrent steps, and a queue depth of 100,000, with no credit card required. [Pricing](https://www.inngest.com/pricing).
+
+# File Storage, Media & Image APIs
+
+[Cloudinary](https://cloudinary.com) - Image and video APIs for uploading, transforming, optimizing, and delivering media through a CDN. The Free plan includes 25 monthly credits, 3 users, upload APIs, image/video transformations, and media delivery; usage is measured through monthly credits. [Pricing](https://cloudinary.com/pricing).

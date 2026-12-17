@@ -64,6 +64,12 @@ Every listing should have an ongoing free plan or genuinely free access—not ju
 
 # Backend-as-a-Service & Databases
 
+[Neon](https://neon.com) - Serverless PostgreSQL with branching and autoscaling for development and production applications. The Free plan includes up to 100 projects, 100 compute-hours per project, 1 GB storage per project (20 GB total), and 5 GB egress per project. [Plans and limits](https://neon.com/docs/introduction/plans).
+
+[MongoDB Atlas](https://www.mongodb.com/atlas) - Fully managed MongoDB database service. Its Free cluster is free forever and includes 512 MB storage with shared compute; it is intended for learning, prototypes, and small development workloads. [Pricing](https://www.mongodb.com/pricing) · [Free cluster limits](https://www.mongodb.com/docs/atlas/reference/free-shared-limitations/).
+
+[Nhost](https://nhost.io) - Open-source backend platform combining managed PostgreSQL, GraphQL APIs, authentication, storage, and serverless functions. The Starter plan is free for one project and includes a 1 GB database, 1 GB storage, and 5 GB egress; projects pause after one week of inactivity. [Pricing](https://nhost.io/pricing).
+
 [Supabase](https://supabase.com) - Open-source Firebase alternative with managed Postgres, authentication, storage, realtime APIs, and edge functions. The Free plan includes 2 active projects, 500 MB database per project, 50,000 monthly active users, and 5 GB egress; free projects pause after one week of inactivity. [Pricing](https://supabase.com/pricing).
 
 [Turso](https://turso.tech) - Managed distributed SQLite database platform for applications and edge workloads. The Free plan includes up to 100 databases, 5 GB storage, 500 million rows read, and 10 million rows written per month. [Pricing](https://turso.tech/pricing).
@@ -89,4 +95,16 @@ Every listing should have an ongoing free plan or genuinely free access—not ju
 # Monitoring & Observability
 
 [Better Stack](https://betterstack.com) - Monitor website uptime, application errors, logs, traces, and status pages from one platform. Its free plan for personal projects includes 10 monitors and heartbeats, 1 status page, 100,000 exceptions per month, and limited telemetry retention. [Pricing](https://betterstack.com/pricing).
+
+# Vector Databases & Embeddings
+
+[Qdrant Cloud](https://qdrant.tech) - Managed vector database for semantic search and AI applications. Its free cloud cluster includes one node with 1 GB RAM, 0.5 vCPU, and 4 GB disk; inactive clusters are suspended after one week and deleted after four weeks unless reactivated. [Pricing](https://qdrant.tech/pricing/) · [Cluster limits](https://qdrant.tech/documentation/cloud/create-cluster/).
+
+# Caching & Redis
+
+[Upstash Redis](https://upstash.com) - Serverless Redis database with REST API access and pay-per-request pricing. The Free plan includes one database, 250 MB data, 500,000 commands per month, and 10 GB monthly bandwidth. [Pricing](https://upstash.com/pricing/redis).
+
+# Analytics & Data APIs
+
+[Tinybird](https://www.tinybird.co) - Serverless ClickHouse platform for ingesting event data, running real-time analytics, and publishing SQL queries as APIs. The no-time-limit Free plan includes 10 GB storage, 1,000 requests per day, and shared compute. [Free plan details](https://www.tinybird.co/docs/forward/pricing/free).
 

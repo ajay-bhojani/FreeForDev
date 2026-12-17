@@ -137,3 +137,19 @@ Every listing should have an ongoing free plan or genuinely free access—not ju
 # File Storage, Media & Image APIs
 
 [Cloudinary](https://cloudinary.com) - Image and video APIs for uploading, transforming, optimizing, and delivering media through a CDN. The Free plan includes 25 monthly credits, 3 users, upload APIs, image/video transformations, and media delivery; usage is measured through monthly credits. [Pricing](https://cloudinary.com/pricing).
+
+# AI Inference APIs & Model Gateways
+
+[Groq](https://groq.com) - High-speed inference API for open models, with an OpenAI-compatible interface for chat, audio, and other workloads. The Free plan provides ongoing access with model-specific request and token limits; exact limits vary by model and are shown in the account's Limits page. [Rate limits](https://console.groq.com/docs/rate-limits) · [API documentation](https://console.groq.com/docs/quickstart).
+
+[OpenRouter](https://openrouter.ai) - Unified API for accessing models from multiple AI providers through one OpenAI-compatible endpoint. Free model variants marked `:free` are available at no token cost, subject to a 20 requests-per-minute and 50 requests-per-day limit; available models and limits can change. [Free models](https://openrouter.ai/collections/free-models) · [Pricing and limits](https://openrouter.ai/pricing).
+
+# Object Storage & File Infrastructure
+
+[Cloudflare R2](https://www.cloudflare.com/products/r2/) - S3-compatible object storage for application uploads, media, backups, and static assets, with no internet egress fees. The Standard storage free tier includes 10 GB-month storage, 1 million Class A operations, and 10 million Class B operations per month. [Pricing and free tier](https://developers.cloudflare.com/r2/pricing/).
+
+[Backblaze B2](https://www.backblaze.com/cloud-storage) - S3-compatible cloud object storage for application files, backups, and archives. The first 10 GB of storage is free, API calls are free for pay-as-you-go customers, and monthly egress is free up to 3 times the average stored data; a payment method is required. [Pricing](https://www.backblaze.com/cloud-storage/pricing) · [Pricing structure](https://help.backblaze.com/hc/en-us/articles/217667478-Understanding-B2-Pricing-Structure).
+
+# Hosted Search & Discovery
+
+[Algolia](https://www.algolia.com) - Hosted search and discovery APIs with SDKs and UI components for adding fast, typo-tolerant search to websites and applications. Its Free plan includes 10,000 search requests, 50,000 records, 5,000 recommendation requests, and 5,000 crawls per month; no credit card is required. [Free plan](https://www.algolia.com/pricing/free-plan).

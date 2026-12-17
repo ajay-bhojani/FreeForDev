@@ -1,64 +1,59 @@
 # Free For Dev - absolutely free
 
-We have collected some free Assets to Enhance your Productivity.
+We have collected free resources to enhance your productivity.
 
-All the Assets published here are either Free with Premium Plans or Only Free.You don't need a Credit Card to use them 😋
+Every listing should have an ongoing free plan or genuinely free access—not just a short trial. Free plans often have usage limits or restrictions, so check the linked official pricing and documentation before choosing a service. Unless stated otherwise, the resources listed here can be started without a credit card.
 
+# Static Web Hosting
 
-# Static Web Host
+[Cloudflare Pages](https://pages.cloudflare.com) - Deploy static websites directly from Git repositories on Cloudflare's global network. The Free plan includes up to 500 builds per month, one concurrent build, and up to 100 custom domains per project. [Limits](https://developers.cloudflare.com/pages/platform/limits/).
 
-[Begin](https://begin.com) - Begin is a ridiculously quick platform for building modern web apps, sites, & APIs. Get started for free, no credit card required.
+[Codeberg Pages](https://codeberg.page) - Free static website hosting for projects on Codeberg, with `.codeberg.page` addresses and support for custom domains. New sites use the newer git-pages deployment system; follow the current setup guide. [Documentation](https://docs.codeberg.org/codeberg-pages/).
 
-[Firebase](https://firebase.google.com) - Firebase is Google’s mobile platform that helps you quickly develop high-quality apps and grow your business.
+[Firebase Hosting](https://firebase.google.com/products/hosting) - Fast and secure hosting for web apps and static content, backed by Google's global infrastructure. Firebase offers a no-cost Spark plan; product quotas and limits apply. [Pricing](https://firebase.google.com/pricing).
 
-[Fleek](https://fleek.co) - Fleek is a suite of tools with everything you need to build modern sites and apps on the Open Web and its protocols seamlessly.
+[GitHub Pages](https://pages.github.com) - Host static websites directly from a GitHub repository. Available on GitHub Free for public repositories; intended for project sites and personal sites, not as free hosting for an online business or SaaS. [GitHub Pages documentation](https://docs.github.com/en/pages).
 
-[Fly.io](https://fly.io) - Deploy App Servers close to Your Users. Make your applications 80% faster by running on physical servers in cities where your users are.
+[GitLab Pages](https://docs.gitlab.com/user/project/pages/) - Host static websites from GitLab repositories and deploy them with GitLab CI/CD. Available on GitLab.com's Free plan, subject to its usage limits. [Pricing](https://about.gitlab.com/pricing/).
 
-[GitHub Pages](https://pages.github.com) - Websites for you and your projects, hosted directly from your GitHub repository. Just edit, push, and your changes are live.
+[MDB GO](https://mdbgo.com) - Deploy websites and small applications using the MDB GO CLI. Its free Hobby tier includes 2 projects, a 2-week container lifetime, 500 MB RAM per project, 1 GB SFTP disk space, and one database with a 500 MB limit. [Pricing](https://mdbgo.com/pricing/).
 
-[Gitlab Pages](https://about.gitlab.com/stages-devops-lifecycle/pages) - GitLab's Pages feature allows you to create websites for your GitLab projects, groups, or user account.
+[Netlify](https://www.netlify.com) - Build and deploy websites with Git-based workflows, deploy previews, and a global CDN. The Free plan uses a monthly credit allowance shared across usage; check the current limits before deploying. [Pricing](https://www.netlify.com/pricing/).
 
-[MDB Go](https://mdbootstrap.com/docs/standard/cli) - Create, deploy and host anything with a single command
+[Render](https://render.com) - Deploy static sites and selected web services for free. Free web services spin down after 15 minutes of inactivity, and free Postgres databases expire after 30 days; best suited to demos, testing, and hobby projects. [Free instance limitations](https://render.com/docs/free).
 
-[Netlify](https://netlify.com) - A powerful serverless platform with an intuitive git-based workflow. Automated deployments, shareable previews, and much more. Get started for free!
+[Surge](https://surge.sh) - Publish static HTML, CSS, and JavaScript projects from the command line. The free plan includes unlimited projects, custom domains, and automatically managed certificates. [Pricing](https://surge.sh/pricing).
 
-[Render](https://render.com) - Render is a unified cloud to build and run all your apps and websites with free SSL, global CDN, private networks and auto deploys from Git.
+[Tiiny Host](https://tiiny.host) - Share a website or static project with a simple upload. The free plan allows 1 live project, a 3 MB upload, 3 uploads per day, 5,000 visits, and 5 GB bandwidth per month. You must sign in at least once every 3 months to keep links online. [Plan limits](https://helpdesk.tiiny.host/en/article/plan-limits-explained-projects-uploads-visits-and-bandwidth-1ihflbr/).
 
-[Surge](https://surge.sh) - Shipping web projects should be fast, easy, and low risk. Surge is static web publishing for Front-End Developers, right from the CLI.
+[Vercel](https://vercel.com) - Deploy frontend projects and web applications with automatic Git integrations and a global CDN. The Hobby plan is free for personal, non-commercial use; commercial projects require an eligible paid plan. [Pricing](https://vercel.com/pricing).
 
-[Vercel](https://vercel.com) - Deploy web projects with the best frontend developer experience and highest end-user performance.
+# Icon Fonts & Libraries
 
-[Tiiny.host](https://tiiny.host) - Tiiny Host is the simplest way to share your web project. Get feedback faster.
+[Bootstrap Icons](https://icons.getbootstrap.com) - Free, open-source icon library with SVGs, SVG sprites, and web-font formats.
 
-# Icon Fonts
+[Font Awesome](https://fontawesome.com) - Popular icon library with a free plan and a large collection of free icons. Some styles, kits, and features require a paid plan. [Plans](https://fontawesome.com/plans).
 
-[Boostrap Icons](https://icons.getbootstrap.com) - Official open source SVG icon library for Bootstrap
+[Heroicons](https://heroicons.com) - Beautiful hand-crafted SVG icons by the makers of Tailwind CSS. MIT licensed.
 
-[Font Awesome](https://fontawesome.com) - The world’s most popular and easiest to use icon set just got an upgrade. More icons. More styles. More Options.
+[Google Fonts Icons](https://fonts.google.com/icons) - Google's library of Material Symbols and icons, available for use in web and app projects.
 
-[Heroicons](https://heroicons.com) - Beautiful hand-crafted SVG icons, by the makers of Tailwind CSS.
+[Ionicons](https://ionic.io/ionicons) - Open-source icon pack for web, iOS, Android, and desktop apps. MIT licensed.
 
-[Icons - Google Fonts](https://fonts.google.com/icons) - Google Fonts is a library of 1052 free licensed font families and APIs for conveniently using the fonts via CSS and Android. We also provide delightful, beautifully crafted icons for common actions and items.
+[Octicons](https://primer.style/octicons) - Scalable icon set handcrafted by GitHub for interface and developer experiences.
 
-[Ionicons](https://ionicons.com/) - Ionicons is an open-sourced and MIT licensed icon pack.
+# Git Hosting & Collaboration
 
-[Octicons](https://primer.style/octicons) - Your project. GitHub's icons.
+[GitHub](https://github.com) - Host public and private Git repositories, collaborate through pull requests and issues, and automate workflows. GitHub Free includes unlimited public and private repositories with plan-specific feature and usage limits. [Plans](https://github.com/pricing).
 
-# Git as a Service
+[GitLab](https://gitlab.com) - Git repository hosting and an integrated DevSecOps platform with source control and CI/CD. The Free plan includes 5 users per top-level group and 400 compute minutes per month on GitLab.com. [Pricing](https://about.gitlab.com/pricing/).
 
-[GitHub](https://gitHub.com) - GitHub is where over 65 million developers shape the future of software, together. Contribute to the open source community, manage your Git repositories, review code like a pro, track bugs and features, power your CI/CD and DevOps workflows, and secure code before you commit it.
+[Bitbucket](https://bitbucket.org) - Git hosting and collaboration from Atlassian. The Free plan supports up to 5 users, unlimited public and private repositories, and 50 Pipelines build minutes per month. [Pricing](https://www.atlassian.com/software/bitbucket/pricing).
 
-[Gitlab](https://gitlab.com/) - Our open DevOps platform is a single application for unparalleled collaboration, visibility, and development velocity.
+[Codeberg](https://codeberg.org) - Non-profit, community-driven Git hosting based on Forgejo, focused on free and open-source software.
 
-[Bit Bucket](https://bitbucket.org) - Collaborate on code with inline comments and pull requests. Manage and share your Git repositories to build and ship software, as a team.
+[SourceForge](https://sourceforge.net) - Host and collaborate on open-source projects, including Git repositories, issue tracking, and release downloads. Its free project-hosting services are intended for open-source projects. [Git documentation](https://sourceforge.net/p/forge/documentation/Git/).
 
-[CodeBase](http://www.codebasehq.com/) - Codebase is the ultimate code hosting platform for professional development teams. Includes source tree browser, in-line comments, notes, and a powerful ticketing system.
+# Code Coverage
 
-[CodeBerg](https://codeberg.org/) - Codeberg is founded as a Non-Profit Organization, with the objective to give the Open-Source code that is running our world a safe and friendly home, and to ensure that free code remains free and secure forever.
-
-[CodeCov](https://codecov.io/) - Codecov is the leading, dedicated code coverage solution. Try Codecov for free now to help your developers find untested code and deploy changes with confidence.
-
-[SourceForge](https://sourceforge.net) - Free, secure and fast downloads from the largest Open Source applications and software directory.
-
-[Gitea](https://www.gitea.com/) - Gitea (Git with a cup of tea) is a painless self-hosted Git service written in Go.
+[Codecov](https://about.codecov.io) - Automated code coverage reporting and analysis for GitHub, GitLab, and Bitbucket repositories. The free Developer plan supports open-source repositories and includes limited private-repository uploads for eligible single-user teams. [Pricing](https://about.codecov.io/pricing/).

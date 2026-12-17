@@ -31,6 +31,7 @@ Free For Dev collects developer tools and services that offer a usable ongoing f
 A quick way to jump to a category.
 
 - [Static Web Hosting](#static-web-hosting)
+- [Free Domains & Subdomains](#free-domains-subdomains)
 - [Icon Fonts & Libraries](#icon-fonts-libraries)
 - [Git Hosting & Collaboration](#git-hosting-collaboration)
 - [Code Coverage](#code-coverage)
@@ -80,6 +81,36 @@ A quick way to jump to a category.
 [Vercel](https://vercel.com) - Deploy frontend projects and web applications with automatic Git integrations and a global CDN. The Hobby plan is free for personal, non-commercial use; commercial projects require an eligible paid plan. [Pricing](https://vercel.com/pricing).
 
 [Railway](https://railway.com) - Deploy applications, APIs, and databases with an integrated developer platform. The $0 Free plan includes $5 of resource usage each month with no credit card required; container services sleep after 5–10 minutes of outbound inactivity and stop when the monthly allowance is exhausted. Static websites have unmetered bandwidth. [Free plan details](https://docs.railway.com/pricing/free-plan).
+
+# Free Domains & Subdomains
+
+> **Note:** The services below provide subdomains under domains they control; they do not give you ownership of a registrable domain such as `.com` or `.dev`. Review each provider's eligibility, approval process, DNS features, and acceptable-use policy before relying on a name for a long-term project.
+
+## Free Developer & Project Subdomains
+
+[is-a.dev](https://is-a.dev) - Free `.is-a.dev` subdomains for developer portfolios and projects. Registration is handled through its GitHub repository and is subject to review and project eligibility. The service also offers `.is-a.bot` subdomains. [Registration](https://github.com/is-a-dev/register) · [Documentation](https://docs.is-a.dev/).
+
+[JS.ORG](https://js.org) - Free `.js.org` subdomains for JavaScript-related projects hosted on GitHub Pages. Your site must contain meaningful JavaScript-related content, and registration is requested through a pull request to the project's repository. [How to register](https://js.org/).
+
+[EU.org](https://nic.eu.org) - Free subdomain registration under `.eu.org` for individuals and non-profit organizations. Requests require manual approval; EU.org is not affiliated with the European Union and does not provide support. [Registration and policy](https://nic.eu.org/).
+
+[is-an.org](https://www.is-an.org) - Free `.is-an.org` subdomains for open-source projects, personal projects, and non-profit organizations. Apply with your requested name, project purpose, and DNS records; approval is reviewed by the maintainers. Inactive or unmaintained names may be reclaimed. [Application and rules](https://www.is-an.org/).
+
+[The Domains Project](https://getyourfree.space) - Community-maintained free `.owns.it.com` subdomains for developer and creator projects. Registration is managed through its public GitHub repository; submit a domain configuration pull request and follow the project's rules. [Available domains and registration](https://github.com/domainsproject/register).
+
+[OpenRepos](https://openrepos.org) - Free subdomains on `.openrepos.org`, `.openrepos.io`, `.openrepos.sh`, `.repos.one`, and `.sourcepage.io` (plus related suffixes) for open-source projects. Requires a public GitHub repository with a license, project ownership verification, and use of an approved hosting target. [Registration and requirements](https://github.com/openrepos-org/register).
+
+[Open Domains](https://open-domains.com) - Community-run free subdomains for personal sites and open-source projects, with options such as `.is-cool.dev`, `.is-local.org`, `.is-not-a.dev`, and `.localplayer.dev`. Its former GitHub registration repository is archived; use the current platform and review its terms before applying. [Current platform](https://open-domains.com) · [Project information](https://github.com/open-domains).
+
+## Free DNS & Dynamic DNS Hostnames
+
+[FreeDNS (afraid.org)](https://freedns.afraid.org) - Free DNS hosting and shared subdomains, including 5 free hostnames from its shared domain registry. Supports A, AAAA, CNAME, MX, NS, TXT, SRV, CAA, and dynamic DNS updates. Shared-domain availability and owner-controlled domain reliability can vary. [Free features](https://freedns.afraid.org/signup/features/) · [FAQ](https://freedns.afraid.org/faq/).
+
+[DuckDNS](https://www.duckdns.org) - Free dynamic DNS hostnames under `.duckdns.org` for home labs, self-hosted apps, and devices with changing IP addresses. Supports automated updates through scripts and APIs; it is a dynamic DNS service rather than a general-purpose domain registrar. [FAQ](https://www.duckdns.org/faqs.jsp) · [Setup](https://www.duckdns.org/install.jsp).
+
+[dynv6](https://dynv6.com) - Free dynamic DNS hostnames for changing IPv4 and IPv6 addresses, with REST, update, DynDNS, SSH, and TSIG update methods. Suitable for self-hosting and network labs; the provider does not offer enterprise-grade DDoS protection or SLAs. [Website and documentation](https://dynv6.com).
+
+[No-IP](https://www.noip.com/free) - Free Dynamic DNS plan with one hostname from its available free domains, one update client, and basic DNS records. The hostname must be confirmed every 30 days to remain active; the free plan does not include an SSL certificate. [Free plan and conditions](https://www.noip.com/free).
 
 # Icon Fonts & Libraries
 

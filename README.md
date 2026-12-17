@@ -1,8 +1,59 @@
-# Free For Dev - absolutely free
+<div align="center">
 
-We have collected free resources to enhance your productivity.
+# Free For Dev
 
-Every listing should have an ongoing free plan or genuinely free access—not just a short trial. Free plans often have usage limits or restrictions, so check the linked official pricing and documentation before choosing a service. Unless stated otherwise, the resources listed here can be started without a credit card.
+### A curated directory of genuinely free tools and services for developers
+
+Discover free hosting, databases, APIs, infrastructure, testing tools, and services to build and ship software.
+
+[Browse the directory](#directory) · [Contribute a resource](#contributing) · [Report an issue](https://github.com/ajay-bhojani/FreeForDev/issues)
+
+</div>
+
+---
+
+## About
+
+Free For Dev collects developer tools and services that offer a usable ongoing free plan or genuinely free access. The goal is to help developers discover practical resources for learning, building, testing, deploying, and maintaining software without immediately committing to paid subscriptions.
+
+**Listing principles**
+- Prefer ongoing free plans over short trials or temporary promotional credits.
+- Link to the provider's official website, pricing, or documentation.
+- Clearly disclose meaningful limits, inactivity rules, credit-card requirements, and commercial-use restrictions whenever known.
+- Avoid duplicate, discontinued, misleading, or no-longer-free listings.
+
+> **Please verify before depending on a service.** Providers can change their plans, quotas, eligibility, and terms at any time. A free plan may include usage caps, sleeping or paused projects, limited retention, or restrictions on commercial use. Check the linked official documentation for the latest terms.
+
+---
+
+## Index
+
+A quick way to jump to a category.
+
+- [Static Web Hosting](#static-web-hosting)
+- [Icon Fonts & Libraries](#icon-fonts-libraries)
+- [Git Hosting & Collaboration](#git-hosting-collaboration)
+- [Code Coverage](#code-coverage)
+- [Serverless & Edge Computing](#serverless-edge-computing)
+- [Backend-as-a-Service & Databases](#backend-as-a-service-databases)
+- [Authentication & User Management](#authentication-user-management)
+- [CI/CD & Build Automation](#cicd-build-automation)
+- [API Development & Testing](#api-development-testing)
+- [Email API & Transactional Email](#email-api-transactional-email)
+- [Monitoring & Observability](#monitoring-observability)
+- [Vector Databases & Embeddings](#vector-databases-embeddings)
+- [Caching & Redis](#caching-redis)
+- [Managed Databases & Streaming](#managed-databases-streaming)
+- [Analytics & Data APIs](#analytics-data-apis)
+- [Background Jobs & Workflow Automation](#background-jobs-workflow-automation)
+- [File Storage, Media & Image APIs](#file-storage-media-image-apis)
+- [AI Inference APIs & Model Gateways](#ai-inference-apis-model-gateways)
+- [Object Storage & File Infrastructure](#object-storage-file-infrastructure)
+- [Hosted Search & Discovery](#hosted-search-discovery)
+
+---
+
+## Directory
 
 # Static Web Hosting
 
@@ -153,3 +204,37 @@ Every listing should have an ongoing free plan or genuinely free access—not ju
 # Hosted Search & Discovery
 
 [Algolia](https://www.algolia.com) - Hosted search and discovery APIs with SDKs and UI components for adding fast, typo-tolerant search to websites and applications. Its Free plan includes 10,000 search requests, 50,000 records, 5,000 recommendation requests, and 5,000 crawls per month; no credit card is required. [Free plan](https://www.algolia.com/pricing/free-plan).
+
+---
+
+## Contributing
+
+Contributions are welcome! Help keep this directory accurate and useful by suggesting genuinely free developer services or improving existing entries.
+
+Before opening a pull request:
+
+1. **Check for duplicates** and make sure the service is not already listed.
+2. **Verify the free offering** on the provider's official pricing page or documentation.
+3. **Include the important limits**, such as monthly quotas, storage, bandwidth, request limits, inactivity policies, required payment methods, and commercial-use restrictions.
+4. **Use the most relevant category** and keep the description concise, factual, and neutral.
+5. **Remove expired claims** and avoid describing a trial, one-time credit, or temporary promotion as an ongoing free plan.
+
+Please include the official service URL and a direct link to the pricing or documentation page that supports the listing.
+
+## Feedback & Issues
+
+Found a broken link, outdated free-tier limit, discontinued service, or incorrect description? [Open an issue](https://github.com/ajay-bhojani/FreeForDev/issues) with the relevant details and, where possible, an official source.
+
+## Disclaimer
+
+This repository is an independent community-curated directory and is not affiliated with, endorsed by, or sponsored by any listed provider. Product names and trademarks belong to their respective owners. Free plans and service terms may change without notice; always review the provider's current terms before use.
+
+---
+
+<div align="center">
+
+**Built for developers, maintained by the community.**
+
+[Back to top](#free-for-dev)
+
+</div>

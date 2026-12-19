@@ -51,6 +51,12 @@ A quick way to jump to a category.
 - [AI Inference APIs & Model Gateways](#ai-inference-apis-model-gateways)
 - [Object Storage & File Infrastructure](#object-storage-file-infrastructure)
 - [Hosted Search & Discovery](#hosted-search-discovery)
+- [Code Quality & Security](#code-quality-security)
+- [Browser Testing & Compatibility](#browser-testing-compatibility)
+- [Cloud Development Environments](#cloud-development-environments)
+- [Local Development & Tunneling](#local-development-tunneling)
+- [Networking & Remote Access](#networking-remote-access)
+- [Diagramming & Whiteboarding](#diagramming-whiteboarding)
 
 ---
 
@@ -178,11 +184,15 @@ A quick way to jump to a category.
 
 [Hoppscotch](https://hoppscotch.com) - Open-source API development and testing tool for REST, GraphQL, and realtime protocols. Its free cloud plan supports personal workspaces, collections, environments, scripts, tests, and collection runs. [Pricing](https://hoppscotch.com/pricing).
 
+[Bruno](https://www.usebruno.com) - Open-source, offline-first API client for exploring and testing REST, GraphQL, gRPC, and WebSocket APIs. Collections are stored as plain-text files in your project, making them easy to version with Git; the free edition runs locally without requiring cloud sync. [Open-source edition and pricing](https://www.usebruno.com/pricing).
+
 # Email API & Transactional Email
 
 [Resend](https://resend.com) - Developer-focused email API with SDKs for popular programming languages and support for transactional email. The Free plan includes 3,000 emails per month, with a daily limit of 100 emails and up to 3 domains. [Pricing](https://resend.com/pricing).
 
 [Brevo](https://www.brevo.com) - Email delivery and marketing platform with transactional email capabilities. The Free plan includes 300 email sends per day and storage for up to 100,000 contacts; daily sending allowances reset and do not roll over. [Plan details](https://help.brevo.com/hc/en-us/articles/208589409-About-Brevo-s-pricing-plans).
+
+[Mailtrap](https://mailtrap.io) - Email delivery platform with a separate Email Sandbox for testing messages in development. The free Email Sending plan includes up to 4,000 emails per month, a 150-email daily limit, one user, and one sending domain; email logs are retained for 3 days. [Pricing and limits](https://mailtrap.io/pricing/).
 
 [MailerSend](https://www.mailersend.com) - Developer-focused transactional email service with an email API, SMTP relay, and drag-and-drop template builder. The Free plan includes 500 emails per month. [Pricing](https://www.mailersend.com/pricing).
 
@@ -193,6 +203,8 @@ A quick way to jump to a category.
 [UptimeRobot](https://uptimerobot.com) - Website and service uptime monitoring with HTTP, keyword, ping, and port checks. The Free plan includes 50 monitors, 5-minute check intervals, and status pages; it can be used for personal and commercial projects without a credit card. [Free plan details](https://help.uptimerobot.com/en/articles/11604710-who-should-use-uptimerobot-s-free-plan).
 
 [Grafana Cloud](https://grafana.com/products/cloud/) - Hosted observability platform for metrics, logs, traces, dashboards, and alerting. Its always-free tier includes a limited allowance for telemetry and host monitoring, with no credit card required; check the current per-product quotas before onboarding. [Pricing and free allowances](https://grafana.com/pricing/).
+
+[Checkly](https://www.checklyhq.com) - Developer-focused synthetic monitoring for APIs and browser journeys, with email, Slack, and webhook alerts. The free Hobby plan includes 10 uptime monitors, 1,000 browser checks, 10,000 API checks, six check locations, and one status page; checks run at a minimum two-minute interval. [Hobby plan limits](https://www.checklyhq.com/pricing/).
 
 # Vector Databases & Embeddings
 
@@ -209,6 +221,8 @@ A quick way to jump to a category.
 # Analytics & Data APIs
 
 [Tinybird](https://www.tinybird.co) - Serverless ClickHouse platform for ingesting event data, running real-time analytics, and publishing SQL queries as APIs. The no-time-limit Free plan includes 10 GB storage, 1,000 requests per day, and shared compute. [Free plan details](https://www.tinybird.co/docs/forward/pricing/free).
+
+[PostHog](https://posthog.com) - Product analytics and developer platform for event analytics, session replay, feature flags, experiments, and error tracking. Its ongoing free allowance includes 1 million analytics events, 5,000 session recordings, and 1 million feature-flag requests per month, with one project and no credit card required. Usage stops at free limits on the free plan. [Pricing and allowances](https://posthog.com/pricing).
 
 # Background Jobs & Workflow Automation
 
@@ -235,6 +249,30 @@ A quick way to jump to a category.
 # Hosted Search & Discovery
 
 [Algolia](https://www.algolia.com) - Hosted search and discovery APIs with SDKs and UI components for adding fast, typo-tolerant search to websites and applications. Its Free plan includes 10,000 search requests, 50,000 records, 5,000 recommendation requests, and 5,000 crawls per month; no credit card is required. [Free plan](https://www.algolia.com/pricing/free-plan).
+
+# Code Quality & Security
+
+[SonarQube Cloud](https://sonarcloud.io) - Cloud-based static analysis for detecting bugs, vulnerabilities, security hotspots, and maintainability issues in repositories and pull requests. Sonar offers free cloud analysis for open-source projects; private-project access and limits depend on the applicable plan. [Open-source offerings](https://www.sonarsource.com/open-source-editions/) · [Subscription plans](https://docs.sonarsource.com/sonarqube-cloud/administering-sonarcloud/managing-subscription/subscription-plans).
+
+# Browser Testing & Compatibility
+
+[BrowserStack](https://www.browserstack.com) - Test websites and applications across real desktop browsers and mobile devices. Eligible open-source projects can apply for the BrowserStack Open Source program, which provides lifetime access to its Live, Automate, and Percy products for up to 5 users and 5 parallel sessions; approval is required. [Open-source program](https://www.browserstack.com/open-source).
+
+# Cloud Development Environments
+
+[GitHub Codespaces](https://github.com/features/codespaces) - Cloud-hosted development environments with a configurable VS Code experience, terminal, and development containers. Personal GitHub Free accounts include 120 core-hours and 15 GB-month of storage per month; the included quota does not apply to organization-owned accounts, and usage beyond the allowance may be billed. [Billing and included quotas](https://docs.github.com/en/billing/concepts/product-billing/github-codespaces).
+
+# Local Development & Tunneling
+
+[ngrok](https://ngrok.com) - Expose local development servers and services through secure public HTTPS tunnels for webhook testing, demos, and integrations. The free plan includes up to 3 online endpoints, one assigned development domain, 1 GB outbound data transfer, and 20,000 HTTP requests per month; custom domains are not included. [Free plan limits](https://ngrok.com/docs/pricing-limits/free-plan-limits).
+
+# Networking & Remote Access
+
+[Tailscale](https://tailscale.com) - Create a secure private network between computers, servers, and development devices without manually configuring a traditional VPN. The Personal plan is free indefinitely for non-commercial personal use and includes up to 6 users, unlimited user devices, and up to 50 tagged resources. [Plans and limits](https://tailscale.com/pricing) · [Personal plan terms](https://tailscale.com/docs/account/manage-plans/free-plans-discounts).
+
+# Diagramming & Whiteboarding
+
+[Excalidraw](https://excalidraw.com) - Free, MIT-licensed virtual whiteboard for sketching architecture diagrams, flowcharts, wireframes, and technical concepts. It offers an infinite canvas, collaboration, export to PNG/SVG, and an embeddable React component. [Source code and license](https://github.com/excalidraw/excalidraw).
 
 ---
 

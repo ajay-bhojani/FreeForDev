@@ -294,6 +294,20 @@ A quick way to jump to a category.
 
 ---
 
+## Contributing
+
+Contributions are welcome! Help keep this directory accurate and useful by suggesting genuinely free developer services or improving existing entries.
+
+Before opening a pull request:
+
+1. **Check for duplicates** and make sure the service is not already listed.
+2. **Verify the free offering** on the provider's official pricing page or documentation.
+3. **Include the important limits**, such as monthly quotas, storage, bandwidth, request limits, inactivity policies, required payment methods, and commercial-use restrictions.
+4. **Use the most relevant category** and keep the description concise, factual, and neutral.
+5. **Remove expired claims** and avoid describing a trial, one-time credit, or temporary promotion as an ongoing free plan.
+
+Please include the official service URL and a direct link to the pricing or documentation page that supports the listing.
+
 ## Feedback & Issues
 
 Found a broken link, outdated free-tier limit, discontinued service, or incorrect description? [Open an issue](https://github.com/ajay-bhojani/FreeForDev/issues) with the relevant details and, where possible, an official source.

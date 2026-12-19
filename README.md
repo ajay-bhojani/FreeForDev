@@ -1,12 +1,28 @@
 <div align="center">
 
-# Free For Dev
+<img src="https://raw.githubusercontent.com/ajay-bhojani/FreeForDev/main/assets/free-for-dev-banner.svg"
+     alt="Free For Dev — Free Developer Tools and Services"
+     width="100%" />
 
-### A curated directory of genuinely free tools and services for developers
+# <img src="https://api.iconify.design/lucide/code-2.svg?color=%230ea5e9" width="28" height="28" alt="" /> Free For Dev
 
-Discover free hosting, databases, APIs, infrastructure, testing tools, and services to build and ship software.
+**A curated directory of genuinely free tools and services for developers.**
 
-[Browse the directory](#directory) · [Contribute a resource](#contributing) · [Report an issue](https://github.com/ajay-bhojani/FreeForDev/issues)
+Discover free hosting, databases, APIs, infrastructure, testing tools, and services to build, ship, and maintain software.
+
+[![GitHub Stars](https://img.shields.io/github/stars/ajay-bhojani/FreeForDev?style=for-the-badge&logo=github&color=181717)](https://github.com/ajay-bhojani/FreeForDev/stargazers)
+[![GitHub Forks](https://img.shields.io/github/forks/ajay-bhojani/FreeForDev?style=for-the-badge&logo=github&color=181717)](https://github.com/ajay-bhojani/FreeForDev/forks)
+[![GitHub Issues](https://img.shields.io/github/issues/ajay-bhojani/FreeForDev?style=for-the-badge&logo=github&color=0ea5e9)](https://github.com/ajay-bhojani/FreeForDev/issues)
+[![License](https://img.shields.io/badge/license-CC0%201.0-64748b?style=for-the-badge)](LICENSE)
+[![Contributions](https://img.shields.io/badge/contributions-welcome-16a34a?style=for-the-badge)](CONTRIBUTING.md)
+
+**Explore. Build. Ship. Save.**
+
+</div>
+
+<div align="center">
+
+<a href="#directory"><img src="https://api.iconify.design/lucide/layout-grid.svg?color=%230ea5e9" width="17" height="17" alt="" /> Browse directory</a> · <a href="#listing-principles"><img src="https://api.iconify.design/lucide/shield-check.svg?color=%230ea5e9" width="17" height="17" alt="" /> Listing principles</a> · <a href="#contributing"><img src="https://api.iconify.design/lucide/git-pull-request.svg?color=%230ea5e9" width="17" height="17" alt="" /> Contribute</a> · <a href="https://github.com/ajay-bhojani/FreeForDev/issues"><img src="https://api.iconify.design/lucide/message-circle.svg?color=%230ea5e9" width="17" height="17" alt="" /> Report an issue</a>
 
 </div>
 
@@ -15,6 +31,8 @@ Discover free hosting, databases, APIs, infrastructure, testing tools, and servi
 ## About
 
 Free For Dev collects developer tools and services that offer a usable ongoing free plan or genuinely free access. The goal is to help developers discover practical resources for learning, building, testing, deploying, and maintaining software without immediately committing to paid subscriptions.
+
+<a id="listing-principles"></a>
 
 **Listing principles**
 - Prefer ongoing free plans over short trials or temporary promotional credits.
@@ -276,20 +294,6 @@ A quick way to jump to a category.
 
 ---
 
-## Contributing
-
-Contributions are welcome! Help keep this directory accurate and useful by suggesting genuinely free developer services or improving existing entries.
-
-Before opening a pull request:
-
-1. **Check for duplicates** and make sure the service is not already listed.
-2. **Verify the free offering** on the provider's official pricing page or documentation.
-3. **Include the important limits**, such as monthly quotas, storage, bandwidth, request limits, inactivity policies, required payment methods, and commercial-use restrictions.
-4. **Use the most relevant category** and keep the description concise, factual, and neutral.
-5. **Remove expired claims** and avoid describing a trial, one-time credit, or temporary promotion as an ongoing free plan.
-
-Please include the official service URL and a direct link to the pricing or documentation page that supports the listing.
-
 ## Feedback & Issues
 
 Found a broken link, outdated free-tier limit, discontinued service, or incorrect description? [Open an issue](https://github.com/ajay-bhojani/FreeForDev/issues) with the relevant details and, where possible, an official source.
@@ -302,8 +306,17 @@ This repository is an independent community-curated directory and is not affilia
 
 <div align="center">
 
-**Built for developers, maintained by the community.**
+**Useful tools should be easier to discover.**
 
-[Back to top](#free-for-dev)
+If this directory saves you time, consider giving it a star, sharing it with other developers, or contributing a resource.
+
+[![Star this repository](https://img.shields.io/badge/Star_this_repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ajay-bhojani/FreeForDev)
+[![Contribute](https://img.shields.io/badge/Contribute-a_resource-16a34a?style=for-the-badge&logo=github)](CONTRIBUTING.md)
+
+[Browse the directory](#directory) · [Contributing guidelines](CONTRIBUTING.md) · [Report an issue](https://github.com/ajay-bhojani/FreeForDev/issues)
+
+Maintained by **[Ajay Bhojani](https://github.com/ajay-bhojani)**
+
+<sub>Independent directory · Community-curated · Free plans and terms should always be verified with providers</sub>
 
 </div>
